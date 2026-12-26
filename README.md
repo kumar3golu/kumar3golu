@@ -1,5 +1,5 @@
 <h1 align="center">kumar3golu</h1>
-<p align="center"><strong>IT Professional | Identity & Access Management | Enterprise IT Infrastructure | IT Operations</strong></p>
+<p align="center"><strong>IT Professional | Identity & Access Management | Azure Cloud | Virtualization </strong></p>
 
 ---
 
